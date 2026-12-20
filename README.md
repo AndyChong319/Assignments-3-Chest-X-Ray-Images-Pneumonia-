@@ -1,4 +1,4 @@
-# Assignments-3-Chest-X-Ray-Images-Pneumonia-
+# WQF7009 Assignments-3-Chest-X-Ray-Images-Pneumonia-
 ## 1. Project Overview
 
 This project implements a chest X-ray classification system using three pretrained convolutional neural network (CNN) models: VGG16, ResNet18 and MobileNetV2.
@@ -49,7 +49,7 @@ The Final Dataset Distribution will be:
 |**Training**|1,072|3,080|4,152|
 |**Validation**|268|770|1,038|
 |**Testing**|231|387|618|
-|**Total**|1571|4,237|5,808|
+|**Total**|1,571|4,237|5,808|
 
 ## 3. Models Implemented
 
@@ -106,7 +106,7 @@ pip install torch torchvision numpy pandas matplotlib seaborn scikit-learn lime 
 
 ### Step 3: Run the notebook
 
-Open the Jupyter Notebook, run the notebook cells in order to perform the following tasks:
+Open the the notebook [Assignment 3_Chong Yao Liang_24231827](https://github.com/AndyChong319/Assignments-3-Chest-X-Ray-Images-Pneumonia-/blob/main/Assignment%203_Chong%20Yao%20Liang_24231827.ipynb), run the notebook cells in order to perform the following tasks:
 
 * Dataset loading and preprocessing.
 
