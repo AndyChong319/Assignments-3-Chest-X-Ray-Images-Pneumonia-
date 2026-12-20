@@ -41,7 +41,7 @@ chest_xray/
         ├── NORMAL/
         └── PNEUMONIA/
 ```
-The notebook performs duplicate checking and creates the training and validation split used in this project.
+The notebook performs duplicate checking and split the training and validation used in this project.
 
 The Final Dataset Distribution will be:
 |Dataset|NORMAL|PNEUMONIA|Total|
