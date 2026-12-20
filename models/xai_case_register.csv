@@ -1,0 +1,5 @@
+Case,Test Index,Image Path,Actual Label,Predicted Label,P(PNEUMONIA)
+TN,0,chest_xray\chest_xray\test\NORMAL\IM-0001-0001.jpeg,NORMAL,NORMAL,0.42351436614990234
+TP,231,chest_xray\chest_xray\test\PNEUMONIA\person100_bacteria_475.jpeg,PNEUMONIA,PNEUMONIA,0.9919775724411011
+FP,11,chest_xray\chest_xray\test\NORMAL\IM-0015-0001.jpeg,NORMAL,PNEUMONIA,0.7647140622138977
+FN,386,chest_xray\chest_xray\test\PNEUMONIA\person154_bacteria_728.jpeg,PNEUMONIA,NORMAL,0.006798285525292158
